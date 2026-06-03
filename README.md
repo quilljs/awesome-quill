@@ -73,6 +73,7 @@ A curated list of awesome things related to Quill
 - [quill-sharedb-cursors](https://github.com/pedrosanta/quill-sharedb-cursors) - Collaborative editing with multi cursors sync using Quill and ShareDB
 - [Ray](https://github.com/teslor/ray) - Desktop Quill based rich text editor for creating and organizing personal notes
 - [Superscript](http://superscriptapp.com) - Comic book script editor for Windows and macOS, built on Quill
+- [Velt](https://sample-apps-quill-comments-demo.vercel.app) - Collaboration SDK adding comments, presence, live cursors and CRDT to Quill
 - [yii2-quill](https://github.com/bizley/yii2-quill) - Yii 2 implementation of Quill, modern WYSIWYG editor
 
 
